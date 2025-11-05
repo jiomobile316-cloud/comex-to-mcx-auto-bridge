@@ -1,1 +1,1 @@
-comex_to_mcx_auto_bridge.py
+import comex_to_mcx_auto_bridge.py
